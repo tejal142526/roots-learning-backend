@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20.5" viewBox="0 0 20 20.5">
+  <g id="Circle_Button_SIZE_MEDIUM_STATE_DEFAULT_STYLE_STYLE3_" data-name="Circle Button [SIZE=MEDIUM][STATE=DEFAULT][STYLE=STYLE3]" transform="translate(-15 -14.5)">
+    <g id="Icon_ICON_feather_linkedin_SIZE_MEDIUM_STATE_DEFAULT_STYLE_STYLE3_" data-name="Icon [ICON=feather/linkedin][SIZE=MEDIUM][STATE=DEFAULT][STYLE=STYLE3]" transform="translate(15 15)">
+      <rect id="Area_ICON:feather_linkedin_SIZE:MEDIUM_STATE:DEFAULT_STYLE:STYLE3_" data-name="Area [ICON:feather/linkedin][SIZE:MEDIUM][STATE:DEFAULT][STYLE:STYLE3]" width="20" height="20" fill="#fff" opacity="0"/>
+      <g id="Icon" transform="translate(1.667 1.667)">
+        <path id="_1009d21e-9af9-4bfc-ae51-b1a15a67e150" data-name="1009d21e-9af9-4bfc-ae51-b1a15a67e150" d="M16,8a6,6,0,0,1,6,6v7H18V14a2,2,0,0,0-4,0v7H10V14A6,6,0,0,1,16,8Z" transform="translate(-3.667 -4.167)" fill="#fff"/>
+        <rect id="_7890c612-7bc5-4329-9c65-e092b1c7cbee" data-name="7890c612-7bc5-4329-9c65-e092b1c7cbee" width="4" height="12" transform="translate(-1.667 4.833)" fill="#fff"/>
+        <circle id="_770bbded-1797-4e05-8a3e-cd0b60bfd42c" data-name="770bbded-1797-4e05-8a3e-cd0b60bfd42c" cx="2" cy="2" r="2" transform="translate(-1.667 -2.167)" fill="#fff"/>
+      </g>
+    </g>
+  </g>
+</svg>

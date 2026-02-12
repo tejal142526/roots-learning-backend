@@ -1,0 +1,8 @@
+1. http://3.7.129.148/arcon-admin/api/v1/resources
+2. http://3.7.129.148/arcon-admin/api/v1/resources/case-studies/articles?paginate=yes&page=1&limit=1&charlimit=10
+3. http://3.7.129.148/arcon-admin/api/v1/resources/case-studies/articles/end-of-an-era-as-4-air-india-boeing-747s-are-deregistered
+4. http://3.7.129.148/arcon-admin/api/v1/tags/airindia?paginate=yes&page=1&limit=1&charlimit=10
+5. http://3.7.129.148/arcon-admin/api/v1/topics
+6. http://3.7.129.148/arcon-admin/api/v1/contactus
+    {"name":"Aavin Seth", "phone": "9876543210", "topic": "Career Related Inquiry"}
+7. 
